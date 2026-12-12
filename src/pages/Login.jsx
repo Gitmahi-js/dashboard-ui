@@ -15,7 +15,7 @@ export default function Login() {
 
       localStorage.setItem("token", response.data.access_token);
 
-      alert("Login successful");
+      alert("You successfully logged in");
 
       window.location.reload();
     } catch {
