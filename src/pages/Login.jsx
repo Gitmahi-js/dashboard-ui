@@ -19,7 +19,7 @@ export default function Login() {
 
       window.location.reload();
     } catch {
-      alert("Login failed");
+      alert("Login failed.");
     }
   };
 
